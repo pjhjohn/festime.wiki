@@ -1,4 +1,4 @@
-# Libraries in Use
+# 사용하던 프로젝트에서 긁어온거라 재편성이 필요합니다
 
 Possible Dependency List of out project. Described in `package.json`  
 Major categories have their own description block.  
