@@ -1,27 +1,27 @@
->hierarchy
-
 ```
-index.js
+index.html
 src/
   actions/
     index.js
-    AddItem.js
-    MakeImage.js
-
+    toggleItem.js
+    timetable2image.js
+    post2facebook.js
+  assets/
+    # Static Assets Here
   components/
-    App.js
-    MenuBar.js
-
+    TimeTable/
+      TimeTable.(js|scss)
+      TimeTableItem.(js|scss)
   containers/
-    Table.js
-    MyTable.js
-    TableItem.js
-
+    App/
+      App.(js|scss)
+      Header.(js|scss)
+      Footer.(js|scss)
+    TimeTable/          # mounted to /timetable
+    MyTimetable/        # mounted to /mytimetable
   reducers/
     index.js
-    MintTimeTable.js
-
-style/
-  style.css/
-
+    toggleItem.js
+    timetable2image.js
+    post2facebook.js
 ```
