@@ -3,7 +3,7 @@
 # Phase0
 per-day timetable re-order & post to facebook
 >  
-- [ ] Starts with [create-react-app](https://github.com/facebookincubator/create-react-app)
+- [x] Starts with [create-react-app](https://github.com/facebookincubator/create-react-app)
 - [ ] html div => image (may use [html2canvas](https://html2canvas.hertzen.com/))
 - [ ] facebook authentication
 - [ ] post image to facebook via [Facebook API](https://developers.facebook.com/docs/)
